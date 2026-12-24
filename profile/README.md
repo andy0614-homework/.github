@@ -10,6 +10,7 @@ A category folder of [Andy-0614](https://github.com/Andy-0614). Only public repo
 
 ### Public repositories
 
+- [graphics-final](https://github.com/andy0614-homework/graphics-final) — Computer graphics final project / 圖學期末專題
 - [ICN_Group5](https://github.com/andy0614-homework/ICN_Group5) — ICN_Group5
 
 ## 繁體中文
@@ -20,4 +21,5 @@ A category folder of [Andy-0614](https://github.com/Andy-0614). Only public repo
 
 ### 公開的 repo
 
+- [graphics-final](https://github.com/andy0614-homework/graphics-final) — Computer graphics final project / 圖學期末專題
 - [ICN_Group5](https://github.com/andy0614-homework/ICN_Group5) — ICN_Group5
